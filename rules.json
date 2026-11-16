@@ -91,15 +91,6 @@
   "dkGuidePdf": "https://cdn.egm.org.tr/sites/files/DK20Rehberi_07.01.2026-3103.pdf",
   "minWage2026": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251226-6.pdf"
  },
- "partner": {
-  "enabled": false,
-  "platforms": [],
-  "title": "",
-  "body": "",
-  "disclosure": "",
-  "button": "",
-  "url": ""
- },
  "other": {
   "fundChangesPerYear": 12,
   "maxFunds": 20,
