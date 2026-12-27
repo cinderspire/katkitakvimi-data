@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "asOf": "2026-11-11",
+ "asOf": "2026-12-27",
  "years": {
   "2026": {
    "dkRateBp": 2000,
@@ -8,6 +8,13 @@
    "monthlyMinWageKurus": 3303000,
    "feeCapBpOfMinWage": 850,
    "source": "https://www.egm.org.tr/bireysel-emeklilik/devlet-katkisi/"
+  },
+  "2027": {
+   "dkRateBp": 2000,
+   "contribCapKurus": 51559200,
+   "monthlyMinWageKurus": 4296600,
+   "feeCapBpOfMinWage": 850,
+   "source": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
   }
  },
  "vesting": [
